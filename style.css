@@ -1,0 +1,197 @@
+/* ===== Basic Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #1e3c72;
+  color: white;
+  padding: 15px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 20px;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd369;
+}
+
+section {
+  padding: 80px 60px;
+  min-height: 100vh;
+}
+
+/* ===== Hero Section ===== */
+#home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+}
+
+#home h2 {
+  font-size: 40px;
+}
+
+#home p {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+#home button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  background: #ffd369;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#home button:hover {
+  background: white;
+  color: #1e3c72;
+}
+
+/* ===== About Section ===== */
+#about {
+  background: white;
+}
+
+#about h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+#about p {
+  font-size: 16px;
+  max-width: 700px;
+}
+
+/* ===== Skills Section ===== */
+#skills {
+  background: #f1f3f6;
+}
+
+#skills h2 {
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skill {
+  background: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.skill:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Projects Section ===== */
+#projects h2 {
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== Contact Section ===== */
+#contact h2 {
+  margin-bottom: 15px;
+  color: #1e3c72;
+}
+
+form {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button[type="submit"] {
+  background: #1e3c72;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background: #2a5298;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1e3c72;
+  color: white;
+}
+
+/* ===== Smooth Scroll ===== */
+html {
+  scroll-behavior: smooth;
+}
